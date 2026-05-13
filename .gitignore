@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+
+# Data (too large for git)
+data/raw/
+data/processed/
+
+# Model checkpoints
+models/*.pt
+models/*.pkl
+models/*.bin
+models/colbert/
+models/splade/
+models/cross_encoder/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
